@@ -1,1 +1,2 @@
  Hii , this is a new text file
+ Adding second line in index file 
